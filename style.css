@@ -1,0 +1,35 @@
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    text-align: center;
+    background-color: rgb(95, 53, 192);
+    border: 2px solid black;
+    margin: 0%;
+}
+body{
+    margin: 0%;
+    background-color: rgb(158, 158, 158);
+}
+img{
+    margin: 20px;
+}
+
+.container1{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.card1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h4{
+    margin: 5px;
+}
+.dita20{
+    display: flex;
+}
+a{
+   color: black;
+}
